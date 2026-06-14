@@ -1,0 +1,224 @@
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6f8;
+  margin: 0;
+}
+
+/* Header (Header.jsx) */
+.ui.fixed.menu {
+  background: #ffffff;
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.ui.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.ui.fixed.menu h2 {
+  text-align: center;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Main Container (AddContact.jsx) */
+.ui.main {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Styling */
+.ui.form .field {
+  margin-bottom: 15px;
+}
+
+.ui.form label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.ui.form input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.ui.form input:focus {
+  border-color: #4f7dbf;
+}
+
+/* Button (Fixed Selector) */
+.ui.button.blue {
+  background: #4f7dbf;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.ui.button.blue:hover {
+  background: #3b66a3;
+}
+
+/* Contact List Container */
+.ui.celled.list {
+  max-width: 900px;
+  margin: 20px auto;
+  background: #ffffff;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+/* Each Contact Item (ContactCard.jsx) */
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Contact Content */
+.content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Name */
+.header {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Email */
+.content div {
+  color: #555;
+  font-size: 14px;
+}
+
+/* Delete Icon */
+.trash.alternate.outline.icon {
+  color: red;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.trash.alternate.outline.icon:hover {
+  transform: scale(1.2);
+}
+
+/* Empty State (Optional if no contacts) */
+.empty-message {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Edit Button */
+.edit-btn {
+  background: #facc15;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-btn:hover {
+  background: #eab308;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+.ui.avatar.image {
+  width: 50px !important;
+  height: 50px !important;
+}
+.item {
+  padding: 10px !important;
+}
+.actions .button {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+.contact-detail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+
+/* Card Styling */
+.contact-detail .ui.card {
+  width: 300px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Image Styling */
+.contact-detail .image img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+/* Content Styling */
+.contact-detail .content {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.contact-detail .header {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.contact-detail .description {
+  font-size: 14px;
+  color: gray;
+  margin-top: 5px;
+}
+
+/* Button Styling */
+.center-div {
+  margin-top: 20px;
+}
+
+.center-div .button {
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 14px;
+}

@@ -1,0 +1,20 @@
+{
+  "contacts": [
+    {
+      "id": "99b7a99f-cfe0-4e83-8223-f300783c6df3",
+      "name": "fayisuu",
+      "email": "fayisu@gmail.com"
+    },
+    {
+      "id": "PIW2R7FOpxI",
+      "name": "sheji",
+      "email": "sheji@gmail.com"
+    },
+    {
+      "id": "dBdxFSJgIFo",
+      "name": "fayas",
+      "email": "fayas@gmail.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
